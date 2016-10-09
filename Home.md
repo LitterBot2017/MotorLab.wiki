@@ -6,9 +6,6 @@ You have to clone this in to a catkin workspace and run a `catkin_make install`.
 
 After that, follow these instructions to update your arduino ros_lib : [http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
 
-
-The instructions for setting up this 
-
 ## Random Notes
 To attach the Arduino to the computer run the following
 `rosrun rosserial_python serial_node.py /dev/<yourcomport>`
