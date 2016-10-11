@@ -18,3 +18,5 @@ When rqt is finally open go to the `perspectives` menu select `import` and pick 
 ## Attach Arduino Instructions
 To attach the Arduino to the computer run the following
 `rosrun rosserial_python serial_node.py /dev/<yourcomport>`
+For example
+`rosrun rosserial_python serial_node.py /dev/ttyACM0`
