@@ -15,6 +15,6 @@ Then type `rqt` into terminal.
 
 When rqt is finally open go to the `perspectives` menu select `import` and pick the test.perspective file also included in the repo. The GUI should load.
 
-## Random Notes
+## Attach Arduino Instructions
 To attach the Arduino to the computer run the following
 `rosrun rosserial_python serial_node.py /dev/<yourcomport>`
