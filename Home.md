@@ -1,4 +1,7 @@
 Welcome to the MotorLab wiki!
+## Launch file instruction
+To start the launch file just send in the following command:
+roslaunch motorlab_translator motor_lab_launcher.launch
 
 ## Build Instructions
 We have custom message for this project that's included in the MotorLab_MSG repository
